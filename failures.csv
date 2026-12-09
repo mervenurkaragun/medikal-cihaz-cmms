@@ -1,0 +1,13 @@
+device_id,failure_date,description,downtime_hours,repair_cost_try
+D001,2026-02-14,Ekran dokunmatik yanıt vermiyor,6,0
+D001,2026-09-03,SpO2 modülü hatası,48,4500
+D003,2026-03-11,Okluzyon alarmı sürekli veriyor,10,800
+D003,2026-08-19,Pompa mekanizması sıkışması,72,3200
+D004,2026-07-02,Batarya şarj olmuyor,24,1200
+D005,2026-04-25,Akış sensörü kalibrasyon hatası,36,2800
+D005,2026-10-09,Soluk devresi sızıntı alarmı,8,350
+D005,2026-11-14,Fan arızası,30,2100
+D006,2026-05-30,Elektrot kablosu kopuk,4,600
+D008,2026-06-17,Vaporizatör kaçak testi başarısız,96,7500
+D010,2026-10-21,Kapı contası aşınması,40,1800
+D002,2026-03-28,Batarya kapasitesi düşük,12,5500

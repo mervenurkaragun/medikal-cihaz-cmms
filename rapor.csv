@@ -1,0 +1,13 @@
+device_id,name,brand_model,serial_no,department,risk_class,pm_interval_months,install_date,last_pm_date,next_pm,days_left,status
+D001,Hasta Monitörü,Mindray BeneVision N12,MB-120045,Yoğun Bakım,IIb,6,2021-03-15,2026-06-10,2026-12-10,1,Yaklasıyor
+D002,Defibrilatör,Philips HeartStart XL+,PH-880231,Acil Servis,IIb,3,2020-09-01,2026-08-20,2026-11-20,-19,Gecikmis
+D003,İnfüzyon Pompası,B. Braun Infusomat,BB-450912,Yoğun Bakım,IIb,6,2022-01-20,2026-04-02,2026-10-02,-68,Gecikmis
+D004,İnfüzyon Pompası,B. Braun Infusomat,BB-450913,Yoğun Bakım,IIb,6,2022-01-20,2026-05-18,2026-11-18,-21,Gecikmis
+D005,Ventilatör,Dräger Evita V500,DR-330778,Yoğun Bakım,IIb,3,2019-11-05,2026-07-30,2026-10-30,-40,Gecikmis
+D006,EKG Cihazı,GE MAC 2000,GE-221904,Kardiyoloji,IIa,12,2021-06-12,2025-10-15,2026-10-15,-55,Gecikmis
+D007,Ultrason,Samsung HS40,SM-770341,Radyoloji,IIa,12,2023-02-08,2026-02-10,2027-02-10,63,Zamanında
+D008,Anestezi Cihazı,Dräger Fabius GS,DR-660512,Ameliyathane,IIb,6,2018-04-22,2026-05-05,2026-11-05,-34,Gecikmis
+D009,Ameliyat Masası,Maquet Alphamaquet,MQ-100287,Ameliyathane,I,12,2020-07-14,2026-01-12,2027-01-12,34,Zamanında
+D010,Oto Klav,Tuttnauer 3870,TT-540196,Sterilizasyon,IIb,6,2019-08-30,2026-09-25,2027-03-25,106,Zamanında
+D011,Pulse Oksimetre,Masimo Rad-97,MS-990124,Servis,IIa,12,2024-01-10,2025-12-01,2026-12-01,-8,Gecikmis
+D012,Hasta Yatağı,Hill-Rom Centrella,HR-301876,Servis,I,12,2022-10-03,2025-11-20,2026-11-20,-19,Gecikmis
